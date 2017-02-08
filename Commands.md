@@ -1,1 +1,3 @@
 There is only one command, and that is `/bar`.  If this command is executed by a player, it will show his or her time spent on the server.  If it is executed by the console, it will require an argument, which is the player to get the time of.  In game players are also able to check the times of other players with the same command, which looks like this: `/bar PLAYERNAME` as long as they have the permission.
+
+There is another usage for the `/bar` command, and that is this: `/bar --v`.  This command displays the version of BurkAR which your server has installed.  This command also requires a separate permission.
