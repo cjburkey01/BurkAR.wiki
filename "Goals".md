@@ -2,4 +2,12 @@ This plugin uses goals rather than ranks, because this doesn't *have* to be used
 
 You will find a `goals.txt` file in the `/plugins/BurkAR/` folder after running your server at least once.  The file will contain a basic example.
 
-It looks like this: `Format: NAME;TIME_IN_TICKS;"command one" "command two" "etc";SERVER_MSG;PLAYER_MSG`
+It looks like this: `NAME;TIME_IN_TICKS;"command one" "command two" "etc";SERVER_MSG;PLAYER_MSG`
+
+The first parameter is the name of the goal, this is currently not shown anywhere, so it can be as dumb as you want.
+
+The next parameter is the time in ticks it takes to reach this goal, for example, 20 ticks is one second.
+
+The next parameter is weird, because it is actually multiple, and those are commands that the server will run when the goal is reached. Each command is surrounded by quotation marks, and separated by **SPACES**.
+
+The final two parameters are messages, the first is sent to each player on the server, the next is sent to the player only.  If you leave one blank, it will not be sent: `name;ticks;"cmd";;No message sent to whole server.` or `name;ticks;"cmd";No message sent to client.;`
