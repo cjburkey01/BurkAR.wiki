@@ -3,4 +3,4 @@ The config file for BurkAR is located in its folder, `/plugins/BurkAR/`.  It is 
 * `extraDebugInConsole`
   * Whether or not to include some extra console output for lag-debugging purposes
   * Default: `true`
-  * Options: `true` or `false`
+  * Options: `true`, `false`
