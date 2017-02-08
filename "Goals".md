@@ -18,7 +18,7 @@ or
 
 ```name;ticks;"cmd";No message sent to client.;```
 
-You may also use %p% in the Commands and Messages parameters in replacement of the player's name.
+You may also use `%p%` in the Commands and Messages parameters in replacement of the player's name.
 
 ## Examples:
 
