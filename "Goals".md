@@ -1,0 +1,1 @@
+This plugin uses goals rather than ranks, because this doesn't *have* to be used for ranking.
