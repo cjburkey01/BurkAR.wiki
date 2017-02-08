@@ -21,4 +21,4 @@ or
 ## Examples:
 
 * `Admin;72000;"op %p%" "eco give %p% 500";%p% is now an admin!;You are now an admin!`
-  * Turns the player into an op, gives them $500, but only after then spent 72,000 ticks on the server, or 3,600 seconds, or 60 minutes.
+  * Turns the player into an op, gives them $500, but only after they spend 72,000 ticks on the server, or 3,600 seconds, or 60 minutes.
