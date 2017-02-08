@@ -10,4 +10,4 @@ The next parameter is the time in ticks it takes to reach this goal, for example
 
 The next parameter is weird, because it is actually multiple, and those are commands that the server will run when the goal is reached. Each command is surrounded by quotation marks, and separated by **SPACES**.
 
-The final two parameters are messages, the first is sent to each player on the server, the next is sent to the player only.  If you leave one blank, it will not be sent: `name;ticks;"cmd";;No message sent to whole server.` or `name;ticks;"cmd";No message sent to client.;`
+The final two parameters are messages, the first is sent to each player on the server, the next is sent to the player only.  If you leave one blank, it will not be sent: ```name;ticks;"cmd";;No message sent to whole server.``` or ```name;ticks;"cmd";No message sent to client.;```
