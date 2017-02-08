@@ -4,3 +4,7 @@ The config file for BurkAR is located in its folder, `/plugins/BurkAR/`.  It is 
   * Whether or not to include some extra console output for lag-debugging purposes
   * Default: `true`
   * Options: `true`, `false`
+* `saveAutomatically`
+  * Whether or not to save the times automatically, if `false`, it will only save when the server is closed or reloaded.
+  * Default: `true`
+  * Options: `true`, `false`
