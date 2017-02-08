@@ -16,3 +16,5 @@ The config file for BurkAR is located in its folder, `/plugins/BurkAR/`.  It is 
   * How often (in ticks [20/s]) that the times of players should be *updated*.  This does *NOT* save them.
   * Default: `5`
   * Options: `1`-`20`
+
+Each config option prefixed with `lang` should be self explanatory.
